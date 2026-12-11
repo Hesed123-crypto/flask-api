@@ -1,0 +1,236 @@
+/*Reset default browser spacing*/
+*{
+    box-sizing:border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI' Tahoma, Geneva, Verdana, sans-serif;
+
+}
+
+body{
+    backgound-color:#f0f2f5;
+    color:#333;
+    padding: 30px 15px;
+
+}
+
+/*Main white dashboard card*/
+
+.container{
+    max-width:800px;
+    margin: 0 auto;
+
+    background: #ffffff;
+    padding:30px;
+    border-radius:12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+
+}
+
+header{
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap:15px;
+    margin-bottom:25px;
+
+}
+
+h1{
+    font-size:1.6rem;
+    color:#1a202c;
+
+}
+
+/*forms styling*/
+
+.budget-form, ,expense-form{
+    display:flex;
+    gap:10px;
+    flex-wrap:wrap;
+
+}
+
+.expense-form{
+    margin-bottom:25px;
+}
+
+input, select, button{
+    padding:10px 14px;
+    border:1px solid #cbd5eo;
+    border-radius:6px;
+    font-size:0.95rem;
+}
+
+.expense-form input[type="text"] {
+    flex:2;
+
+}
+
+.expense-form input[type="number"], .expense-form select{
+    flex:1;
+
+}
+
+button{
+    background-color:#2563eb;
+    color:white;
+    border:none;
+    font-weight:600;
+    cursor:pointer;
+    transition: background 0.2s;
+
+}
+
+button:hover {
+    background-color:#1d4ed8;
+
+}
+
+/*3 Summary Cards using CSS Grid*/
+
+.summary-grid{
+    display:grid;
+    grid-template-columns:repeat(3, 1fr);
+    gap:15px;
+    margin-bottom:20px
+}
+
+.card{
+    backgorund:#f8fafc;
+    padding:18px;
+    border-radius:8px;
+    border:1px solid #e2e8fo;
+
+}
+
+.card h3{
+    font-size:0.85rem;
+    color:#64748b;
+    text-transform: uppercase;
+    margin-bottom:8px;
+
+}
+
+.card .spent{
+    color:#d97706;
+}
+
+.card .safe {
+    color:#16a34a;
+}
+
+.card .danger{
+    color: #dc2626;
+}
+
+/*Progress Bar*/
+
+.progress-container{
+    width:100%;
+    height:12px;
+    background-color: #e2e8f0
+    border-radius: 999px:
+    overflow:hidden;
+    margin-bottom:6px:
+
+}
+
+.progress-bar {
+    height:100%;
+    background-color:#2563eb;
+    transition:width 0.3s ease;
+
+}
+
+.progress-text{
+    font-size:0.85rem;
+    color:#64748b;
+    text-align:right;
+    margin-bottom:25px;
+
+}
+
+/*Expenses Table*/
+
+table {
+    width:100%;
+    border-collapse:collapse;
+
+}
+
+th, td {
+    padding:12px 15px;
+    text-align:left;
+    border-bottom:1px solid#e2e8f0;
+}
+
+th {
+    background-color:#f8fafc;
+    color:#475569;
+    fony-size:0.85rem;
+    text-transform:uppercase;
+
+}
+
+/*Color coded by category Badges*/
+
+.badge {
+    padding:4px 10px;
+    border-radius:999px;
+    font-size:0.8rem;
+    font-weight:600;
+    background:#e2e8f0;
+    color:#334155;
+
+}
+
+.badge.food{
+    background: #dcfce7;
+    color:#166534;
+}
+
+.badge.transport{
+    background:#dbeafe;
+    color:#1e40ad;
+}
+
+.badge.bills{
+    background: #fef3c7;
+    color:#92400e;
+}
+
+.badge.shopping{
+    background:#fef3c7;
+    color:92300e;
+}
+
+.badge.gaming{
+    background:#0B0E14;
+    color:#F8FAFC
+}
+
+.badge.party{
+    background:#120924
+    color:#1f113b;
+}
+
+delete-btn {
+    color:#dc2626;
+    text-decoration:none;
+    font-size:0.85rem;
+    font-weight:600;
+
+}
+
+.delete-btn:hover {
+    text-decoration:underline;
+}
+
+.empty-msg {
+    text-align:center;
+    color:#94a3b8;
+    padding:25px;
+    
+}
